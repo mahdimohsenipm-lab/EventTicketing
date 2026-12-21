@@ -7,6 +7,12 @@ namespace Ticket.Api.Extensions;
 
 public static class ServiceCollectionExtensions
 {
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="services"></param>
+    /// <param name="configuration"></param>
+    /// <returns></returns>
     public static IServiceCollection AddDatabase(
         this IServiceCollection services,
         IConfiguration configuration)

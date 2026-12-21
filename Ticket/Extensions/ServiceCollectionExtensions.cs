@@ -8,7 +8,7 @@ namespace Ticket.Api.Extensions;
 public static class ServiceCollectionExtensions
 {
     /// <summary>
-    /// 
+    /// شسیشسی
     /// </summary>
     /// <param name="services"></param>
     /// <param name="configuration"></param>

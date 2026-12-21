@@ -1,0 +1,106 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+ out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.ncb
+*.sdf
+*.opensdf
+*.cachefile
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# .NET tooling and test output
+TestResults/
+[Tt]est[Rr]esult*/
+.coverage
+.coverage.*
+*.coverage
+*.coveragexml
+BenchmarkDotNet.Artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Local databases and database files
+*.mdf
+*.ldf
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# Logs and temporary files
+*.log
+logs/
+[Ll]ogs/
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Application configuration:
+# Ignore environment-specific files, which commonly contain local secrets.
+appsettings.*.json
+
+# Keep a safe, shareable base configuration and example template.
+# IMPORTANT: appsettings.json must contain placeholders/safe defaults only.
+!appsettings.json
+!appsettings.example.json
+
+# User-specific / local secrets
+secrets.json
+*.secrets.json
+
+# Certificates and private keys
+*.pfx
+*.p12
+*.key
+*.pem
+*.crt
+*.cer
+
+# Azure / cloud credentials
+.azure/
+.aws/
+.gcloud/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Publish output
+publish/
+wwwroot/lib/

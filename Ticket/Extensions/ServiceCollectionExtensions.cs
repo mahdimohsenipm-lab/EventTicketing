@@ -13,6 +13,7 @@ public static class ServiceCollectionExtensions
     /// <param name="services"></param>
     /// <param name="configuration"></param>
     /// <returns></returns>
+    /// //////test
     public static IServiceCollection AddDatabase(
         this IServiceCollection services,
         IConfiguration configuration)

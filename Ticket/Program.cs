@@ -1,5 +1,6 @@
 
 using Ticket.Api.Extensions;
+using WebFramework.Middleware;
 
 namespace Ticket
 {
@@ -31,6 +32,8 @@ namespace Ticket
 
 
             app.MapControllers();
+
+            app.UseCustomExceptionMiddleware();
 
             app.Run();
         }

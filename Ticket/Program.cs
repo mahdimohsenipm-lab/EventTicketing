@@ -1,4 +1,5 @@
 
+using NLog;
 using Ticket.Api.Extensions;
 using WebFramework.Middleware;
 
@@ -35,7 +36,23 @@ namespace Ticket
 
             app.UseCustomExceptionMiddleware();
 
-            app.Run();
+            LogManager.Setup().LoadConfigurationFromFile("nlog.config");
+
+            var logger = LogManager.GetCurrentClassLogger();
+            try
+            {
+                logger.Debug("init main");
+                app.Run();
+            }
+            catch (Exception ex)
+            {
+                logger.Error(ex, "Stopped program because of exception");
+                throw;
+            }
+            finally
+            {
+                NLog.LogManager.Shutdown();
+            }
         }
     }
 }
